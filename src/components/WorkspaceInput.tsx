@@ -65,6 +65,7 @@ export function WorkspaceInput({ currentPhase, config, onSend, onSystemCommand }
     const slashCommands: SlashCommand[] = useMemo(() => [
         { id: 'help', label: '/help', description: 'Show available commands', insert: '/help' },
         { id: 'models', label: '/models', description: 'List Ollama models', insert: '/models' },
+        { id: 'context', label: '/context', description: 'Show smart context state', insert: '/context' },
         { id: 'clear', label: '/clear', description: 'Clear local output (Cmd+L)', insert: '/clear' },
         { id: 'remember', label: '/remember', description: 'Remember a note', insert: '/remember ' },
         { id: 'pin', label: '/pin', description: 'Pin a note', insert: '/pin ' },

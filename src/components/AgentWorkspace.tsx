@@ -386,7 +386,7 @@ export function AgentWorkspace({ runId, currentPhase, stream: initialStream, onS
                 return;
             }
             case 'context': {
-                // Debug command to show smart context state
+                // Show smart context state
                 const summary = getContextSummary(sessionContextRef.current);
                 const phaseOutputs = Array.from(sessionContextRef.current.phaseOutputs.entries())
                     .map(([phase, output]) => `${phase}: ${output.summary.slice(0, 100)}...`)
